@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanał Osiem</title>
+
+<style>
+body {
+  margin:0;
+  background:black;
+  color:white;
+  font-family:Arial, sans-serif;
+  text-align:center;
+}
+
+.logo {
+  margin-top:120px;
+}
+
+.red-line {
+  width:200px;
+  height:4px;
+  background:red;
+  margin:20px auto;
+}
+</style>
+</head>
+<body>
+
+<div class="logo">
+  <h1 style="font-size:70px; letter-spacing:5px;">OSIEM</h1>
+  <div class="red-line"></div>
+</div>
+
+<h3>Oficjalna strona Kanału Osiem</h3>
+
+</body>
+</html>
